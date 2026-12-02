@@ -1,3 +1,10 @@
+// RIFTBOUND: CORE DEFENDER — entry for make.fun best-arcade-game-20261201-2000.
+// The Keeper's shield turns the rift's own shots back: 5 foes, 3 bosses,
+// 4 upgrades, 12 waves, 1 Core — Helix-9 must reach 100% overcharge by Wave 12.
+// The game itself lives in game/ (plain static files, desktop browser, no network);
+// this entrypoint only hands it in, unchanged in behaviour from the starter:
+// copy game/ + screenshots/ to /output and write dossier.json for the judge.
+// (Authored by the build agent for this entry, 3 Dec 2026.)
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
