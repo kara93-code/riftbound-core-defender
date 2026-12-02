@@ -16,7 +16,12 @@ export function createInput(canvas) {
   let mouseSeen = false;
 
   function keyName(e) {
-    const k = e.key.length === 1 ? e.key.toLowerCase() : e.key;
+    // BUGFIX R4 (3 Des 2026): e.key for named keys is capitalised by the
+    // browser ('Enter', 'Escape', 'ArrowLeft', 'Shift') but every check below
+    // compares lowercase ('enter', 'escape', 'arrowleft', 'shift') — so Enter
+    // (start), Escape (pause), arrows (rotate) and Shift (boost) were all
+    // dead in a real browser. Lowercase every key, not just single chars.
+    const k = e.key.toLowerCase();
     return k === ' ' ? 'space' : k;
   }
 
